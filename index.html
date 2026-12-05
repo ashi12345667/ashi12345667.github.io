@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayushi Vishwakarma — Mechanical Engineering undergraduate at IIT Indore exploring aerospace propulsion, high-speed aerodynamics, computational mechanics and autonomous systems." />
+  <meta name="theme-color" content="#0b6bd1" />
+  <title>Ayushi Vishwakarma — Engineering & Research Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&family=Satisfy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Icon sprite: every icon and project glyph on the page is defined once here -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.8 7.2 8.2 6.3 8.2-6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l1.8 4.6-2.4 1.5a11 11 0 0 0 5.5 5.5l1.5-2.4L20 15v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+      <!-- Research interest icons -->
+      <symbol id="r-propulsion" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="48" cy="48" r="38" opacity=".45"/><circle cx="48" cy="48" r="25"/><circle cx="48" cy="48" r="9" fill="currentColor" fill-opacity=".25"/><path d="M6 30h20M2 48h18M6 66h20M70 30h20M76 48h18M70 66h20" opacity=".7"/></g></symbol>
+      <symbol id="r-shock" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 62 52 50v24Z" fill="currentColor" fill-opacity=".25"/><path d="M10 62 74 14M10 62 88 30M10 62 92 48" opacity=".75"/><path d="M4 82h88" opacity=".35"/></g></symbol>
+      <symbol id="r-cfd" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 22Q48 8 88 22M8 40Q48 32 88 40M8 58Q48 58 88 58M8 76Q48 86 88 76"/><path d="M24 14Q18 48 24 84M48 14V84M72 14Q78 48 72 84" opacity=".55"/></g></symbol>
+
+      <!-- Project glyphs -->
+      <symbol id="g-turbine" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="50" cy="50" r="44" opacity=".35"/><circle cx="50" cy="50" r="7" fill="currentColor" fill-opacity=".3"/><g fill="currentColor" fill-opacity=".18"><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(45 50 50)"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(90 50 50)"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(135 50 50)"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(180 50 50)"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(225 50 50)"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(270 50 50)"/><path d="M50 46C53 32 62 22 76 17 74 31 64 42 53 50Z" transform="rotate(315 50 50)"/></g></g></symbol>
+      <symbol id="g-flutter" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M0 40h120" stroke-width="1" opacity=".3" stroke-dasharray="3 5"/><path d="M0 40C10 2 20 2 30 40S50 78 60 40 80 2 90 40s20 38 30 0" stroke-width="2" opacity=".4"/><path d="M0 40C10 22 20 22 30 40S50 58 60 40 80 22 90 40s20 18 30 0" stroke-width="3"/></g></symbol>
+      <symbol id="g-micro" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6 16h108M6 64h108" stroke-width="3"/><path d="M12 28h34M12 36h64M12 44h64M12 52h34" stroke-width="2.2" opacity=".85"/><path d="M80 40h24m-6-5 6 5-6 5" stroke-width="2.2"/></g></symbol>
+      <symbol id="g-finger" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 62h34l26-18 24-26" stroke-width="10" opacity=".22"/><path d="M12 62h34l26-18 24-26" stroke-width="2.2"/><circle cx="46" cy="62" r="5" fill="#071126" stroke-width="2.2"/><circle cx="72" cy="44" r="5" fill="#071126" stroke-width="2.2"/><circle cx="96" cy="18" r="5" fill="#071126" stroke-width="2.2"/><path d="M14 74c18-4 40-4 60-18" stroke-width="1.5" opacity=".5" stroke-dasharray="2 5"/></g></symbol>
+      <symbol id="g-traffic" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linecap="round"><rect x="6" y="6" width="108" height="68" rx="3" stroke-width="1.6" opacity=".4"/><path d="M60 6v68" stroke-width="1.6" stroke-dasharray="5 6" opacity=".6"/><rect x="18" y="38" width="26" height="16" rx="2" stroke-width="2.2"/><rect x="72" y="18" width="22" height="14" rx="2" stroke-width="2.2"/><rect x="74" y="50" width="26" height="16" rx="2" stroke-width="2.2" opacity=".6"/></g></symbol>
+      <symbol id="g-ocr" viewBox="0 0 120 80"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M14 22v-10h10M106 22v-10H96M14 58v10h10M106 58v10H96" stroke-width="2.2"/><path d="M30 28h46M30 40h58M30 52h38" stroke-width="2.6" opacity=".5"/><path d="M10 40h100" stroke-width="2.2"/></g></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Ayushi Vishwakarma — back to top">
+          <span class="brand-mark">AV</span>
+          <span class="brand-name">Ayushi Vishwakarma</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-panel">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-panel" id="nav-panel">
+          <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+          </div>
+          <div class="nav-end">
+            <ul class="social-list" aria-label="Profiles">
+              <li><a href="https://github.com/ashi12345667" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a></li>
+              <li><a href="https://www.linkedin.com/in/ayushi-vishwakarma" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a></li>
+              <li><a href="mailto:ayushiv611@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a></li>
+            </ul>
+            <a class="nav-cta" href="#contact">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="dot-grid" aria-hidden="true"></span>
+            <h1 id="hero-title" class="hero-title">
+              <span class="line line-first"><span>Ayushi</span></span>
+              <span class="hero-script" aria-hidden="true">Aerospace</span>
+              <span class="line line-second"><span>Vishwakarma</span></span>
+            </h1>
+            <p class="hero-lede">Pre-final-year Mechanical Engineering student at IIT Indore, working on gas turbine aerodynamics, conjugate heat transfer and high-speed flow physics.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#projects">Explore my work</a>
+              <a class="link-arrow" href="#contact">Get in touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+            <p class="hero-address">IIT Indore, Madhya Pradesh, India</p>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <div class="glow glow-blue"></div>
+            <div class="glow glow-pink"></div>
+            <div class="ghost-stack">
+              <span class="ghost ghost-outline">Flow</span>
+              <span class="ghost ghost-fill">Flow</span>
+              <span class="ghost ghost-outline">Flow</span>
+            </div>
+            <span class="ring-disc"></span>
+            <svg class="turbine" viewBox="0 0 600 600" focusable="false">
+              <defs>
+                <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#8bdcff" />
+                  <stop offset=".55" stop-color="#1a8cff" />
+                  <stop offset="1" stop-color="#0a3ea8" />
+                </linearGradient>
+                <radialGradient id="hubGrad" cx=".35" cy=".3" r=".9">
+                  <stop offset="0" stop-color="#bdeaff" />
+                  <stop offset=".5" stop-color="#14b8ff" />
+                  <stop offset="1" stop-color="#0a56c8" />
+                </radialGradient>
+                <path id="blade" d="M-6 -70 C10 -125 55 -180 104 -214 L120 -204 C94 -158 62 -108 40 -56 Z" />
+              </defs>
+              <circle cx="300" cy="300" r="292" fill="none" stroke="#8bdcff" stroke-opacity=".5" stroke-width="8" stroke-dasharray="1.5 13.3" />
+              <circle cx="300" cy="300" r="268" fill="none" stroke="#8bdcff" stroke-opacity=".3" />
+              <circle cx="300" cy="300" r="246" fill="none" stroke="#14b8ff" stroke-opacity=".35" stroke-dasharray="3 9" />
+              <g transform="translate(300 300)">
+                <g class="rotor">
+                  <use href="#blade" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(20)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(40)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(60)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(80)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(100)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(120)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(140)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(160)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(180)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(200)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(220)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(240)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(260)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(280)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(300)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(320)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <use href="#blade" transform="rotate(340)" fill="url(#bladeGrad)" stroke="#d6f1ff" stroke-opacity=".6" />
+                  <circle r="244" fill="none" stroke="url(#bladeGrad)" stroke-width="14" />
+                  <circle r="236" fill="none" stroke="#d6f1ff" stroke-opacity=".45" />
+                  <circle r="86" fill="#071126" stroke="#14b8ff" stroke-width="2" />
+                  <circle r="60" fill="url(#hubGrad)" />
+                  <circle r="14" fill="#071126" />
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <p class="hero-tag" aria-hidden="true"><span>CFD / CHT / FSI</span></p>
+        <div class="slants" aria-hidden="true"><i></i><i></i><i></i></div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="sec-head">
+            <h2>About <span class="script">me</span></h2>
+          </div>
+          <div class="about-grid">
+            <aside class="id-panel">
+              <p class="id-label">Pre-final-year undergraduate</p>
+              <p class="id-main">Mechanical Engineering</p>
+              <p class="id-sub">Indian Institute of Technology Indore</p>
+              <ul class="id-interests" aria-label="Interests">
+                <li>Aerospace propulsion</li>
+                <li>Computational mechanics</li>
+                <li>Autonomous robotics</li>
+                <li>Visual communication</li>
+              </ul>
+            </aside>
+            <div class="about-copy">
+              <p>My academic and research interests centre on aerospace engineering, propulsion systems, gas turbine aerodynamics, high-speed flows and computational mechanics. My project work also includes autonomous robotics, particularly perception, mapping and navigation.</p>
+              <p>I also have an interest in graphic design and visual communication, using Adobe Express and Canva to present technical ideas clearly.</p>
+              <div class="about-links">
+                <a class="link-arrow" href="#experience">Research experience <svg class="icon"><use href="#i-arrow"/></svg></a>
+                <a class="link-arrow" href="#projects">Projects <svg class="icon"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESEARCH INTERESTS -->
+      <section class="section section-alt" id="research">
+        <div class="container">
+          <div class="sec-head">
+            <h2>Research <span class="script">interests</span></h2>
+            <p>The engineering domains and physical questions I want to keep exploring.</p>
+          </div>
+          <div class="research-grid">
+            <article class="card research-card research-lead">
+              <svg class="research-icon" aria-hidden="true"><use href="#r-propulsion"/></svg>
+              <h3>Aerospace & propulsion</h3>
+              <p>Propulsion systems and the aerodynamic processes governing their performance, from gas turbines to air-breathing engines.</p>
+              <ul class="chips"><li>Scramjet & dual-mode propulsion</li><li>Gas turbine aerodynamics</li></ul>
+            </article>
+            <article class="card research-card">
+              <svg class="research-icon" aria-hidden="true"><use href="#r-shock"/></svg>
+              <h3>High-speed & hypersonic aerodynamics</h3>
+              <p>Compressible-flow phenomena and their influence on aerodynamic and thermal behaviour in high-speed regimes.</p>
+              <ul class="chips"><li>Compressible flow physics</li><li>Shock–boundary layer interactions</li><li>Flow separation & mixing</li><li>Heat transfer & active cooling</li></ul>
+            </article>
+            <article class="card research-card">
+              <svg class="research-icon" aria-hidden="true"><use href="#r-cfd"/></svg>
+              <h3>Computational mechanics</h3>
+              <p>Numerical investigation of coupled fluid, thermal and structural phenomena using computational modelling and simulation.</p>
+              <ul class="chips"><li>Computational fluid dynamics (CFD)</li><li>Conjugate heat transfer (CHT)</li><li>Fluid–structure interaction (FSI)</li><li>Numerical modelling & simulation</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="sec-head">
+            <h2>Fellowship <span class="script">experience</span></h2>
+            <p>Summer research fellowship at the Aero-Propulsion Laboratory, IIT Kanpur.</p>
+          </div>
+          <article class="experience">
+            <div class="experience-aside">
+              <span class="exp-year" aria-hidden="true">2026</span>
+              <p class="exp-date">May – July 2026</p>
+              <p class="exp-type">Summer Research Fellowship</p>
+              <span class="exp-stamp"><b>IIT</b>Kanpur</span>
+            </div>
+            <div class="experience-main">
+              <p class="exp-overline">IASc–INSA–NASI Summer Research Fellowship</p>
+              <h3>Aerothermal and thermo-structural analysis of a gas turbine nozzle guide vane</h3>
+              <p class="exp-where">Research Intern, Indian Institute of Technology Kanpur</p>
+              <p class="exp-where exp-where-sub">Aero-Propulsion Laboratory under Prof. Abhijit Kushari</p>
+              <h4>Research contributions</h4>
+              <ol class="steps">
+                <li><div><strong>Established a reliable 3D CFD framework</strong> for gas turbine NGV analysis by validating numerical predictions against NASA C3X experimental data and resolving mesh-sensitivity issues.</div></li>
+                <li><div><strong>Addressed aerodynamic performance variations</strong> through parametric studies of blade solidity and angle of attack, analysing flow separation, wake development and pressure losses to identify a favourable blade configuration.</div></li>
+                <li><div><strong>Investigated blade overheating and cooling performance</strong> by developing a fully coupled three-domain CHT model, assessing coolant-flow effects on temperature distribution, heat transfer and cooling effectiveness.</div></li>
+                <li><div><strong>Addressed thermally induced structural loading</strong> through one-way thermo-structural FSI, transferring CHT-derived temperature fields to ANSYS Mechanical to evaluate deformation, thermal strain and von Mises stress.</div></li>
+              </ol>
+              <p class="chips-label">Key skills</p>
+              <ul class="chips"><li>3D CFD</li><li>Conjugate Heat Transfer</li><li>Turbomachinery Aerodynamics</li><li>CFD Validation & Mesh Independence</li><li>Thermo-Structural FSI</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <div class="sec-head">
+            <h2>Selected <span class="script">projects</span></h2>
+            <p>Selected academic and technical projects. Public repositories are linked from the cards.</p>
+          </div>
+          <div class="project-grid">
+            <article class="card project project-feature">
+              <div class="project-visual"><svg class="glyph" aria-hidden="true"><use href="#g-turbine"/></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Research · Aerospace, 2026</p>
+                <h3>Gas Turbine NGV: Aerothermal and Thermo-Structural Analysis</h3>
+                <p>Investigated the aerodynamic and thermal behaviour of an internally cooled nozzle guide vane through three-dimensional CFD, conjugate heat transfer and one-way thermo-structural analysis.</p>
+                <ul class="chips"><li>ANSYS Fluent</li><li>CHT</li><li>ANSYS Mechanical</li></ul>
+                <a class="link-arrow" href="#experience">View research details <svg class="icon"><use href="#i-arrow"/></svg></a>
+              </div>
+            </article>
+
+            <article class="card project project-half">
+              <div class="project-visual"><svg class="glyph" aria-hidden="true"><use href="#g-flutter"/></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Course project · Flight Mechanics</p>
+                <h3>Aeroelastic Flutter Suppression Using Active Control</h3>
+                <p>Developed a reduced-order aeroelastic model and a PD-based control strategy to counteract negative aerodynamic damping and suppress self-excited oscillations.</p>
+                <ul class="points"><li>Identified flutter through damping loss and pole migration.</li><li>Reported an approximately 50× increase in critical flutter speed in the model.</li><li>Checked closed-loop stability using pole analysis and root locus.</li></ul>
+                <ul class="chips"><li>MATLAB</li><li>PD Control</li><li>Root Locus</li></ul>
+              </div>
+            </article>
+
+            <article class="card project project-half">
+              <div class="project-visual"><svg class="glyph" aria-hidden="true"><use href="#g-micro"/></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Course project · Microfluidics</p>
+                <h3>Numerical Investigation of Laminar Flow in Microchannels</h3>
+                <p>Simulated pressure-driven laminar flow in rectangular microchannels with aspect ratios of 1 and 0.64, and compared numerical predictions with analytical correlations.</p>
+                <ul class="points"><li>Studied six inlet pressure conditions from 1,000 to 10,000 Pa.</li><li>Compared friction factor, Reynolds number, velocity and mass flow rate.</li><li>Obtained 2–5% deviation from analytical predictions.</li></ul>
+                <ul class="chips"><li>ANSYS Fluent 2025</li><li>Meshing</li><li>Validation</li></ul>
+              </div>
+            </article>
+
+            <article class="card project project-feature">
+              <div class="project-visual"><svg class="glyph" aria-hidden="true"><use href="#g-finger"/></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Course project · Mechatronics</p>
+                <h3>Sensor-Controlled Finger Rehabilitation Exoskeleton</h3>
+                <p>Designed a low-cost, 3D-printed finger exoskeleton that replicates healthy finger movements on an impaired finger using a master–slave control architecture.</p>
+                <ul class="points"><li>Integrated a flex sensor with an Arduino Uno to capture finger bending and convert readings into PWM signals for servo-based actuation.</li><li>Built the electromechanical setup with an MG995 servo motor, LiPo power supply and LM2596S buck converter for controlled finger movement.</li><li>Explored adjustable motion limits and open-loop, sensor-driven actuation for a modular rehabilitation prototype.</li></ul>
+                <ul class="chips"><li>Embedded Systems</li><li>Arduino</li><li>Sensor–Actuator Integration</li><li>3D Printing</li><li>Mechatronics</li></ul>
+              </div>
+            </article>
+
+            <article class="card project project-half">
+              <div class="project-visual"><svg class="glyph" aria-hidden="true"><use href="#g-traffic"/></svg></div>
+              <div class="project-body">
+                <p class="project-meta">Vishwakarma Awards · Aug–Dec 2024</p>
+                <h3>PRaVAH: AI-Based Adaptive Traffic Control System</h3>
+                <p>Built a real-time vehicle detection and tracking pipeline and developed a priority-based signal optimization approach using lane-wise traffic information.</p>
+                <ul class="points"><li>Integrated YOLOv8 and ByteTrack for vehicle detection and tracking.</li><li>Used OpenCV polygon regions of interest for lane-wise traffic estimation.</li><li>Implemented anomaly detection and emergency-vehicle identification.</li></ul>
+                <ul class="chips"><li>Python</li><li>YOLOv8</li><li>ByteTrack</li><li>OpenCV</li></ul>
+                <a class="link-arrow" href="https://github.com/ashi12345667/Pravah" target="_blank" rel="noopener noreferrer">View repository <svg class="icon"><use href="#i-arrow"/></svg></a>
+              </div>
+            </article>
+
+            <article class="card project project-half">
+              <div class="project-visual"><svg class="glyph" aria-hidden="true"><use href="#g-ocr"/></svg></div>
+              <div class="project-body">
+                <p class="project-meta">IITISoC · May–Jul 2024</p>
+                <h3>PolyREAD: Multilingual OCR-to-Speech System</h3>
+                <p>Designed a modular pipeline combining optical character recognition, language detection, translation and speech synthesis for multilingual accessibility.</p>
+                <ul class="points"><li>Explored a two-stage, language-aware OCR refinement approach.</li><li>Implemented preprocessing and filtering to study OCR robustness.</li><li>Focused on cross-lingual information access.</li></ul>
+                <ul class="chips"><li>OCR</li><li>Language Detection</li><li>Speech Synthesis</li></ul>
+                <a class="link-arrow" href="https://github.com/ashi12345667/POLYREAD" target="_blank" rel="noopener noreferrer">View repository <svg class="icon"><use href="#i-arrow"/></svg></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="sec-head">
+            <h2>Technical <span class="script">skills</span></h2>
+            <p>Software and tools used across engineering analysis, design and programming.</p>
+          </div>
+          <div class="skills-grid">
+            <article class="card skills-card skills-core">
+              <h3>Engineering & computation</h3>
+              <div class="skill-group"><h4>Analysis & simulation</h4><ul class="chips chips-solid"><li>ANSYS Fluent</li><li>ANSYS CFX</li><li>ANSYS Static Structural</li><li>MATLAB</li></ul></div>
+              <div class="skill-group"><h4>CAD & design</h4><ul class="chips chips-solid"><li>Fusion 360</li><li>AutoCAD</li><li>ANSYS SpaceClaim</li><li>ANSYS DesignModeler</li></ul></div>
+              <div class="skill-group"><h4>Programming</h4><ul class="chips chips-solid"><li>Python</li><li>C++</li></ul></div>
+              <div class="skill-group"><h4>Visual design</h4><ul class="chips chips-solid"><li>Canva</li><li>Adobe Express</li></ul></div>
+            </article>
+            <article class="card skills-card skills-extra">
+              <h3>Additional tools</h3>
+              <p class="skills-sub">Developing familiarity</p>
+              <div class="skill-group"><h4>Machine learning & computer vision</h4><ul class="chips"><li>PyTorch</li><li>OpenCV</li><li>Scikit-learn</li></ul></div>
+              <div class="skill-group"><h4>Robotics & middleware</h4><ul class="chips"><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>RTAB-Map</li></ul></div>
+              <div class="skill-group"><h4>Simulation & visualization</h4><ul class="chips"><li>Gazebo</li><li>RViz</li></ul></div>
+              <p class="skills-note">Tools in this group are at elementary proficiency level, as indicated in the resume.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION & LEADERSHIP -->
+      <section class="section section-alt" id="education">
+        <div class="container">
+          <div class="sec-head">
+            <h2>Academics <span class="script">&amp; leadership</span></h2>
+            <p>Academic qualifications, relevant coursework and positions of responsibility.</p>
+          </div>
+          <div class="edu-grid">
+            <div class="edu-column">
+              <div class="edu-list">
+                <article class="edu-item"><p class="edu-year">2024 – present</p><div class="edu-main"><h3>Bachelor of Technology, Mechanical Engineering</h3><p>Indian Institute of Technology Indore</p><p class="edu-note">Major · Current CGPA: 8.82 / 10</p></div><strong class="edu-score">8.82<span>/10</span></strong></article>
+                <article class="edu-item"><p class="edu-year">2024</p><div class="edu-main"><h3>Senior Secondary</h3><p>MP Board</p></div><strong class="edu-score">91.4<span>%</span></strong></article>
+                <article class="edu-item"><p class="edu-year">2022</p><div class="edu-main"><h3>Secondary</h3><p>CBSE Board</p></div><strong class="edu-score">96.6<span>%</span></strong></article>
+              </div>
+              <div class="cert">
+                <span class="cert-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                <div><p class="cert-label">Project certificate</p><h3>PRaVAH: AI-Based Adaptive Traffic Control System</h3><p>Vishwakarma Awards project certificate</p></div>
+              </div>
+            </div>
+
+            <div class="card coursework">
+              <h3>Relevant coursework</h3>
+              <div class="course-cols">
+                <div><h4>Mathematics</h4><ul class="course-list"><li>Numerical Methods</li><li>Linear Algebra</li><li>Differential Equations</li><li>Real Analysis</li><li>Complex Analysis</li></ul></div>
+                <div><h4>Mechanical engineering</h4><ul class="course-list"><li>Thermodynamics</li><li>Fluid Mechanics</li><li>Solid Mechanics</li><li>Theory of Manufacturing Processes</li><li>Introduction to Additive Manufacturing</li><li>Principles of Industrial Engineering</li></ul></div>
+                <div><h4>Electives</h4><ul class="course-list"><li>Flight Mechanics and Control Systems</li><li>Microfluidics</li><li>Fundamentals of Acoustics</li><li>Basic Electronic Engineering</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <article class="position">
+            <p class="position-date">Apr 2026 – present</p>
+            <div>
+              <p class="position-org">Robotics Club, IIT Indore</p>
+              <h3>Co-Head, Autonomy Lead</h3>
+              <p>Contributing to the autonomy domain through robotics development, navigation and perception systems, technical coordination and team activities.</p>
+            </div>
+            <p class="position-label">Positions of responsibility</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <h2>Connect <span class="script">with me</span></h2>
+            <p>For research discussions, academic opportunities, engineering projects or professional collaborations, feel free to reach out.</p>
+            <a class="btn btn-dark" href="mailto:ayushiv611@gmail.com">Email me <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+          <ul class="contact-list">
+            <li><svg class="icon"><use href="#i-mail"/></svg><div><span>Personal email</span><a href="mailto:ayushiv611@gmail.com">ayushiv611@gmail.com</a></div></li>
+            <li><svg class="icon"><use href="#i-mail"/></svg><div><span>Institute email</span><a href="mailto:me240003015@iiti.ac.in">me240003015@iiti.ac.in</a></div></li>
+            <li><svg class="icon"><use href="#i-phone"/></svg><div><span>Phone</span><a href="tel:+916263980775">+91 62639 80775</a></div></li>
+            <li><svg class="icon"><use href="#i-linkedin"/></svg><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/ayushi-vishwakarma" target="_blank" rel="noopener noreferrer">linkedin.com/in/ayushi-vishwakarma</a></div></li>
+            <li><svg class="icon"><use href="#i-github"/></svg><div><span>GitHub</span><a href="https://github.com/ashi12345667" target="_blank" rel="noopener noreferrer">github.com/ashi12345667</a></div></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">AV</span></a>
+        <p>Designed & developed by Ayushi Vishwakarma</p>
+        <p class="copyright">© <span id="year">2026</span> Ayushi Vishwakarma</p>
+        <a class="back-top" href="#top">Back to top <svg class="icon"><use href="#i-up"/></svg></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
